@@ -6,7 +6,7 @@ Generate real authentication log events on the Windows 11 lab target by running 
 
 ## Pre-reqisites
 
-Ensure that the Core-Lab is set up and configured as instructed in [core-lab setup](https://github.com/Salvadel/soc-homelab-environment/blob/main/core-lab/README.md).
+Ensure that the Core-Lab is set up and configured as instructed in [core-lab setup](https://github.com/Salvadel/soc-homelab/blob/main/core-lab/README.md).
 
 See [password-spraying](./README.md) for how the attack is reproduced.
 

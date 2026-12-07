@@ -13,7 +13,7 @@ This section explains the general process for setting up and running any investi
 
 ### Prerequisites
 
-The [core lab](https://github.com/Salvadel/soc-homelab-environment/blob/main/core-lab/README.md) must be fully built out before running any investigation in this series.
+The [core lab](https://github.com/Salvadel/soc-homelab/blob/main/core-lab/README.md) must be fully built out before running any investigation in this series.
 
 ### Steps
 
@@ -34,7 +34,7 @@ python3 /path-to-file
 Example
 
 ```
-python3 password_spray.py
+python3 password-spraying.py
 ```
 
 4. Let the script run to completion. Do not interrupt it partway through; an incomplete run can leave a misleading dataset

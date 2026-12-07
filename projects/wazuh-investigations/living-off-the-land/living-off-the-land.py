@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-obfuscated_powershell_exec.py
+living-off-the-land.py
 
 Executes a base64 encoded PowerShell command chain (whoami, systeminfo, ipconfig)
 on a remote Windows target over WMI, using impacket's wmiexec.py, to generate
@@ -35,8 +35,8 @@ def main():
                          help="Windows target IP, default 192.168.20.20")
     parser.add_argument("--username", default="Admin",
                          help="Account to authenticate with, default Admin")
-    parser.add_argument("--password", default="44685",
-                         help="Password for the account, default 44685")
+    parser.add_argument("--password", required=True,
+                         help="Password for the lab account")
     parser.add_argument("--log-file", default="obfuscated_powershell_log.csv",
                          help="CSV file to write the execution record to")
     args = parser.parse_args()

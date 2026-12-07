@@ -50,7 +50,7 @@ soc-homelab/
 │   └── images/
 └── projects/
     ├── README.md
-    ├── wazuh-detection-engineering-and-monitoring/
+    ├── wazuh-investigations/
     ├── soar-automation/
     └── aws-cloud-integration/
 

@@ -10,7 +10,7 @@ The primary investigative question was:
 
 ## Prerequisites
 
-Ensure that the Core-Lab is set up and configured as instructed in [core-lab setup](https://github.com/Salvadel/soc-homelab-environment/blob/main/core-lab/README.md).
+Ensure that the Core-Lab is set up and configured as instructed in [core-lab setup](https://github.com/Salvadel/soc-homelab/blob/main/core-lab/README.md).
 
 See [living-off-the-land](./README.md) for how the activity is reproduced.
 

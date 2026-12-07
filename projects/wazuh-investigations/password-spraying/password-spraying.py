@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-password_spray.py
+password-spraying.py
 
 Password spray tool for the Wazuh Investigations homelab series.
 Performs real SMB login attempts against a Windows target using impacket's
